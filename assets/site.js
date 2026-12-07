@@ -4,7 +4,7 @@
     nav2: { en: "DACx", ro: "DACx" },
     nav3: { en: "Ecosystem", ro: "Ecosistem" },
     wp: { en: "Whitepaper", ro: "Whitepaper" },
-    apk: { en: "Download DACx 1.5.11", ro: "Descarcă DACx 1.5.11" },
+    apk: { en: "Download DACx", ro: "Descarcă DACx" },
     kicker: { en: "Solana · Token-2022 · Utility", ro: "Solana · Token-2022 · Utilitar" },
     h1a: { en: "Human", ro: "Activitate" },
     h1b: { en: "activity.", ro: "umană." },
@@ -15,8 +15,8 @@
     live: { en: "Live · Android 1.5.11", ro: "Live · Android 1.5.11" },
     dacxTitle: { en: "Private messenger.", ro: "Messenger privat." },
     dacxBody: {
-      en: "xID. Messages disappear 3 minutes after they are read. Solana Devnet wallet. Not end-to-end encrypted. Not mainnet $DAC.",
-      ro: "xID. Mesajele dispar la 3 minute după citire. Wallet Solana Devnet. Nu este E2EE. Nu este $DAC mainnet."
+      en: "DACx Android beta v1.5.11. xID. Messages disappear 3 minutes after they are read. Solana Devnet wallet. Not end-to-end encrypted. Not mainnet $DAC. Install the APK for native wallet-security updates; OTA alone is not enough.",
+      ro: "DACx beta Android v1.5.11. xID. Mesajele dispar la 3 minute după citire. Wallet Solana Devnet. Nu este E2EE. Nu este $DAC mainnet. Instalează APK-ul pentru actualizările native de securitate ale walletului; OTA singură nu este suficientă."
     },
     dev: { en: "Devnet · In development", ro: "Devnet · În dezvoltare" },
     rutaBody: {

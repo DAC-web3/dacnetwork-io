@@ -4,4 +4,6 @@ Allow: /
 Disallow: /*?*utm_
 Disallow: /*?*fbclid=
 
+Content-Signal: search=yes, ai-train=no
+
 Sitemap: https://dacnetwork.io/sitemap.xml

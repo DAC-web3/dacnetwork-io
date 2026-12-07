@@ -1,0 +1,91 @@
+# DACnetwork
+
+DACnetwork is a decentralized Solana Web3 ecosystem for digital identity, human activity, digital society, and physical-infrastructure research. Official website: https://dacnetwork.io/
+
+## DACx
+
+DACx is the live Android beta messenger published by DACnetwork. The current public version is 1.5.11. DACx uses a nine-digit xID and supports ephemeral messages. Its wallet is on Solana Devnet, not on the $DAC mainnet token. Messages are held on DACx servers until read and are deleted three minutes after reading. They are not end-to-end encrypted.
+
+- Official page: https://dacnetwork.io/dacx/
+- Official release: https://github.com/DAC-web3/dacx/releases/tag/v1.5.11
+- Official APK: https://github.com/DAC-web3/dacx/releases/download/v1.5.11/dacx-1.5.11.apk
+
+## rutaX
+
+rutaX is a Proof of Activity mobile application in development on Solana Devnet. The published concept describes GPS route validation and anti-fraud checks. There is no public APK or live mainnet reward system. The published Devnet rule is 1 $DAC per 10 km, capped at 5 per user per day and 50,000 per network per day.
+
+- Official page: https://dacnetwork.io/rutax/
+
+## DACmeta
+
+DACmeta is a planned digital-society concept for social VR, community spaces, custom avatars, and a future 3D marketplace. It is not a released virtual world or live marketplace.
+
+- Official page: https://dacnetwork.io/dacmeta/
+
+## DAC Smart Systems
+
+DAC Smart Systems is in research and development. DAC Sentinel is the first project in its design and development stage: a proposed local-first system for environmental sensing, presence sensing, and compatible local camera viewing. The source project material reports laboratory capabilities and test results, but these have not been independently reproduced. No DAC Sentinel Home 0.1 functional hardware is confirmed by the available official sources. Service packages and collaborations are proposals, not confirmed commercial offers. No live DePIN node network or public node-reward service is represented as active.
+
+- Official page: https://dacnetwork.io/smart-systems/
+
+## $DAC
+
+$DAC is described by DACnetwork as a Solana Token-2022 utility token. It is not an investment and does not promise profit or guaranteed returns.
+
+Published by DACnetwork:
+
+- The supply reported in the previous audit snapshot was 3,000,000,000 $DAC. This is a point-in-time snapshot, not a complete historical supply record or a fresh on-chain verification.
+- The previous snapshot reported a 0.5% Token-2022 transfer fee on eligible transfers. The transfer fee mechanism withholds the configured fee; it does not automatically burn withheld fees.
+- The mint and freeze authorities were reported as null in the previous audit snapshot. They are not presented here as a fresh live verification.
+- The token is available on Solana mainnet; DACx's separate Devnet mint is testing-only.
+
+### On-chain data for the $DAC mainnet mint
+
+- Historical mint data from a previous Solana Mainnet snapshot (not an RPC result from this audit):
+- Mint owner: Token-2022
+- Supply in the previous snapshot: 3,000,000,000 $DAC
+- Decimals: 9
+- Mint authority in the previous snapshot: null
+- Freeze authority in the previous snapshot: null
+- Transfer fee: 50 basis points (0.5%)
+- Maximum transfer fee: 1,000,000,000 $DAC
+- Transfer-fee config authority: `28MLzTu2CN5A7HwJzXu84bDg54mtr4wa3hRSep3KLnpL`
+- Withdraw-withheld authority: `5qUgUsQFMjGWmsZhLegZYdv9iiFoLyXvenc2jhexY4bt`
+
+The mint authority was null in the previous audit snapshot, so additional tokens could not be minted through that authority at that time. The freeze authority was null in the same snapshot, so token accounts could not be frozen through that authority at that time. These are snapshot observations, not fresh live verification.
+
+The transfer-fee config authority was reported as populated in the previous audit snapshot and can modify the transfer-fee configuration while active. The withdraw-withheld authority can withdraw withheld transfer fees. Withdrawing withheld fees is an operation distinct from burning tokens. The withdraw-withheld authority is not itself a mint authority or a burn authority.
+
+DACnetwork publicly describes periodic monthly burning. This LOT and its reconciliation do not independently demonstrate historical burns or a monthly burn schedule. No burn transaction or burn history is presented here as independently verified.
+
+The on-chain values above are retained from a previous Solana Mainnet snapshot. They are a snapshot and do not establish the token's complete historical supply. They were not reverified through RPC in this audit.
+
+- Mainnet mint: `4m9XHiFaZcoUiMxaJH9DbxSXJXuQuXASw3q35hZPjghb`
+- Mainnet verification: https://solscan.io/token/4m9XHiFaZcoUiMxaJH9DbxSXJXuQuXASw3q35hZPjghb
+- DACx Devnet mint: `8NeGLu1s8jQjvrtgpTKPMkGg71NKKpwaMthhUSkfLatR`
+- On-chain metadata: https://dacnetwork.io/dac-metadata.json
+
+The DACx Devnet mint and all Devnet assets are for testing and have no claim of $DAC mainnet value. The public DACx wallet is not a $DAC mainnet wallet.
+
+## Official resources
+
+- Homepage: https://dacnetwork.io/
+- About DACnetwork: https://dacnetwork.io/about/ — overview of the ecosystem and project statuses.
+- Sitemap: https://dacnetwork.io/sitemap.xml
+- Whitepaper v2.0: https://dacnetwork.io/whitepaper.html
+- GitHub organization: https://github.com/DAC-web3
+- X: https://x.com/DACLabs
+- Telegram: https://t.me/DACNetwork
+- LinkedIn: https://www.linkedin.com/company/dacnetwork-web3/
+
+## Terms and Privacy
+
+- Terms of Use: https://dacnetwork.io/terms.html
+- Privacy Policy: https://dacnetwork.io/privacy.html
+
+## Contact
+
+- Contact page: https://dacnetwork.io/contact/
+- Official email: admin@dacnetwork.io
+
+The official Terms page states that the association is under registration under Romanian law OG 26/2000 and is not yet listed in the official register. Its official registration details are therefore not confirmed on the website and are not included here.

@@ -7,18 +7,18 @@
 
   var T = {
     en: {
-      title: 'Your privacy',
-      text: 'This site stores only essential data in your browser (such as your language choice) and loads fonts from Google Fonts. Read our',
+      title: 'Privacy information',
+      text: 'This website stores your language preference and whether you have dismissed this notice in your browser. It also loads fonts from Google Fonts. For more information, read our Privacy Policy.',
       link: 'Privacy Policy',
-      accept: 'Accept',
-      ignore: 'Ignore'
+      accept: 'Dismiss permanently',
+      ignore: 'Close for this session'
     },
     ro: {
-      title: 'Confidențialitatea ta',
-      text: 'Acest site stochează în browser doar date esențiale (precum alegerea limbii) și încarcă fonturi de la Google Fonts. Citește',
+      title: 'Informații despre confidențialitate',
+      text: 'Acest site stochează în browser preferința de limbă și informația că ați închis această notificare. De asemenea, încarcă fonturi de la Google Fonts. Pentru mai multe informații, citiți Politica de confidențialitate.',
       link: 'Politica de confidențialitate',
-      accept: 'Accept',
-      ignore: 'Ignoră'
+      accept: 'Închide permanent',
+      ignore: 'Închide pentru această sesiune'
     }
   };
 
